@@ -1,0 +1,37 @@
+{
+  "title": "DevOps Sentinel Overview",
+  "uid": "devops-sentinel-overview",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "15s",
+  "panels": [
+    {
+      "id": 1,
+      "title": "Host CPU Usage (%)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 0 },
+      "targets": [{ "expr": "sentinel_host_cpu_percent", "legendFormat": "CPU %" }]
+    },
+    {
+      "id": 2,
+      "title": "Host Memory Usage (%)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 },
+      "targets": [{ "expr": "sentinel_host_memory_percent", "legendFormat": "Memory %" }]
+    },
+    {
+      "id": 3,
+      "title": "Application Availability (1=UP, 0.5=DEGRADED, 0=DOWN)",
+      "type": "stat",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 8 },
+      "targets": [{ "expr": "sentinel_app_up", "legendFormat": "{{application_name}}" }]
+    },
+    {
+      "id": 4,
+      "title": "Application Response Time (ms)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 8 },
+      "targets": [{ "expr": "sentinel_app_response_time_ms", "legendFormat": "{{application_name}}" }]
+    }
+  ]
+}

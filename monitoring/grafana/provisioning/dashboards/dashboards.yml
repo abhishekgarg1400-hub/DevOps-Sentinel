@@ -1,0 +1,9 @@
+apiVersion: 1
+
+providers:
+  - name: DevOps Sentinel
+    orgId: 1
+    folder: DevOps Sentinel
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
